@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web page</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        .z {
+            z-index: 100;
+            position: fixed;
+            top: 0px;
+            left: 0px;
+            width: 100%;
+        }
+
+        .note {
+            font-size: 15px;
+            text-align: center;
+            width: 100%;
+            padding: 5px;
+            background-color: white;
+        }
+
+        .head {
+            background-color: navy;
+            color: white;
+            width: 100%;
+            text-align: center;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nav1 {
+            background-color: #2F2F2F;
+            font-size: 18px;
+            width: 100%;
+        }
+
+        .nav1 ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            justify-content: space-around;
+        }
+
+        .nav1 li {
+            margin: 10px 20px;
+        }
+
+        .nav1 a {
+            text-decoration: none;
+            color: white;
+            cursor: pointer;
+        }
+        p{
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+        .main{
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            padding: 10px;
+            margin-top: 115px;
+            flex-wrap: wrap;
+        }
+        .box1,.box2,.box3{
+            flex:1 1 0px;
+            min-width: 280px;
+        }
+        .d1,.d2,.d3{
+            background-color: #F9F5F0;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px black;
+            margin: 10px auto;
+            padding: 10px;
+            text-align: center;
+            max-width: 100%;
+        }
+        .fimg,.pimg,.bimg{
+            width:100%;
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+         #contact{
+            background-color: black;
+            color: white;
+            text-align: center;
+            width: 100%;  
+            flex-wrap: wrap; 
+            
+                 
+        }
+        
+        @media (max-width:768px)
+        {
+           
+            .nav1 ul{
+                flex-direction: column;
+                align-items: center;
+            }
+            .main{
+                flex-direction: column;
+                margin-top: 240px;
+            }
+            #contact{
+                flex-direction: column;
+            }
+
+            
+        }
+        /* @media (min-width:769px)
+        {
+            .main{
+                flex-direction: row;
+            }
+            
+        }
+         */
+    </style>
+</head>
+
+<body>
+    <div class="z">
+        <div class="note"><i>Top Sports Vehicle Headlines</i></div>
+
+        <header class="head">
+            <h1>Vehicles Portal</h1>
+        </header>
+
+        <nav class="nav1">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Latest News</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+    </div>
+
+    <div class="main">
+        <div class="box1">
+            <div class="d1">
+                <img src="ferrari-F80.webp" alt="ferrari=f80" class="fimg">
+                <p>The <b>Ferrari F80</b> is a new hybrid-electric hypercar featuring a twin-turbo V6 engine combined with
+                    three
+                    electric motors for a total output of 1,200 horsepower, enabling it to accelerate from 0 to 100 km/h
+                    in
+                    about 2.15 seconds. It utilizes Formula 1-derived technology, such as an active suspension system
+                    and
+                    high-density magnetic motors, and generates over 1,000 kg of downforce for impressive aerodynamic
+                    performance. The F80 also includes advanced features like a "Boost Optimisation" system that learns
+                    track curves to deliver extra power at opportune moments. </p>
+            </div>
+            <div class="d1">
+                <img src="f1.jpg" alt="f1-car" class="fimg">
+                <p><b>Ferrari's F1</b> cars, such as the recent SF-24 and the new SF-25, are defined by their hybrid V6
+                    engines,
+                    lightweight carbon fiber composite chassis with Halo protection, and advanced aerodynamic features.
+                    Key
+                    components include a longitudinal Ferrari gearbox, Brembo carbon disc brakes with electronic
+                    brake-by-wire on the rear, and a pull-rod suspension system. The cars also feature 18-inch wheels
+                    and
+                    comply with strict FIA regulations on weight, engine size, and hybrid power. </p>
+            </div>
+            <div class="d1">
+                <img src="vintage.webp" alt="ferrari-vintage" class="fimg">
+                <p>The<b> Ferrari 250 GTO</b> is a legendary 1960s grand tourer produced by Ferrari to dominate racing, making
+                    it
+                    the world's most valuable car, with only 36 units ever made. It is powered by a 3.0-liter,
+                    300-horsepower V12 engine, features a lightweight body, and was known for its exquisite design and
+                    engineering excellence. The "250" refers to its cylinder displacement (250cc per cylinder), and
+                    "GTO"
+                    stands for "Gran Turismo Omologata," meaning type-approved grand tourer. </p>
+            </div>
+        </div>
+        <div class="box2">
+            <div class="d2">
+                <img src="Ducati.jpeg" alt="ducati" class="bimg">
+                <p>The<b> Ducati Panigale V4</b> is a sport bike with a 1,103 cc (67.3 cu in) desmodromic 90° V4 engine
+                    introduced by Ducati in 2018 as the successor to the V-twin engined 1299. A smaller engine
+                    displacement version complies with the Superbike category competition regulations which state "Over
+                    750 cc up to 1000 cc" for three and four cylinder 4-stroke engines.[3]
+
+                    The name "Panigale" comes from the small manufacturing town of Borgo Panigale.[4] The Panigale V4
+                    uses the new Desmosedici Stradale V4 engine, derived from the Desmosedici MotoGP racing engine.
+
+                    The Panigale V4's 1,103 cc (67.3 cu in) desmodromic 90° V4 engine, unlike the prior 1199 and 1299
+                    where the engine is the primary element of the frame, is surrounded by a more conventional aluminum
+                    perimeter frame.[12] The engine is rotated further backwards than other Ducatis, so that the
+                    swingarm pivot is mated to the rear cylinders, rather than lower on the engine near the
+                    crankshaft.[9] Unlike most street bikes and previous Ducatis other than MotoGP racing machines, the
+                    Panigale V4's engine rotates in the opposite direction to the wheels, counteracting the gyroscopic
+                    effect and therefore decreasing the force necessary to change the bike's inclination.</p>
+            </div>
+            <div class="d2">
+                <img src="h2rk.jpg" alt="kawasaki" class="bimg">
+                <p>The 2025<b> Kawasaki Ninja H2R</b> is a track-only hypersport motorcycle featuring a powerful 998cc
+                    supercharged inline-four engine producing around 310 horsepower (326 hp with RAM air). Key updates
+                    include optimized aerodynamics, refined supercharger system, and advanced electronics like Kawasaki
+                    Traction Control (KTRC) and a new quick shifter to harness its extreme performance, which includes
+                    speeds exceeding 250 mph. It features a distinct, functional carbon fiber aero package, a
+                    lightweight trellis frame, Öhlins suspension, and powerful Brembo brakes. Engine & Performance
+                    Engine: 998cc inline-four, force-fed by a Kawasaki-designed supercharger.
+                    Power: Around 310 horsepower, increasing to approximately 326 hp with RAM air assist at high speeds.
+                    Acceleration: Capable of 0 to 60 mph in under 2.5 seconds, with acceleration that is described as
+                    violent.
+                    Top Speed: Exceeds 250 mph. </p>
+            </div>
+        </div>
+        <div class="box3">
+            <div class="d3">
+                <img src="pagani.avif" alt="pagani" class="pimg">
+                <p>The<b> Jesko</b> is a hypercar by the Swedish manufacturer Koenigsegg. It features a 5.0L twin-turbocharged
+                    V8 engine, producing 1280 hp on standard gasoline or 1600 hp on E85 biofuel, paired with a
+                    revolutionary 9-speed Light Speed Transmission (LST). The car comes in two main variants: the Jesko
+                    Attack for high downforce and track performance, and the Jesko Absolut, designed for extreme top
+                    speed.Engine: A 5.0L twin-turbocharged V8 with the world's lightest V8 crankshaft.
+                    Power: 1280 hp (gasoline) or 1600 hp (E85). </p>
+            </div>
+            <div class="d3">
+                <img src="chiron.jpg" alt="bugatti" class="pimg">
+                <p>The<b> Bugatti Chiron</b> is a limited-production hyper sports car, the successor to the Veyron, powered by
+                    a 1500-1600 PS, 8.0-liter, quad-turbocharged W16 engine. It features advanced aerodynamics and
+                    intelligent active rear wing, with various models like the Chiron Sport and Chiron Super Sport
+                    offering different performance focuses, such as enhanced agility or record-breaking speeds. The
+                    Chiron has now finished production, with its 500th and final unit being a unique special edition.
+                    Engine: A massive 8.0-liter, 16-cylinder (W16) engine with four turbochargers, producing between
+                    1500 to 1600 PS and 1600 Nm of torque.</p>
+            </div>
+            <div class="d3">
+                <img src="lamborgini.jpg" alt="lamborgini" class="pimg">
+                <p>The<b> Lamborghini Aventador</b> is a discontinued, V12-powered, all-wheel-drive supercar known for its
+                    aggressive design, head-turning performance, and cutting-edge technology. Production spanned a
+                    decade, culminating in the final Aventador Ultimae, featuring a powerful 6.5-liter V12 engine and
+                    7-speed transmission. Key features include its push-rod suspension, dynamic all-wheel-drive, and
+                    options like rear-wheel steering on later models, delivering thrilling handling and a signature
+                    exhaust sound. Engine: A naturally aspirated, mid-rear, 6.5-liter V12 petrol engine.
+                    Power & Performance: Varying power outputs depending on the model, with the Ultimae producing 780
+                    PS. </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="contact">
+        <div>
+            <h3>About Us</h3>
+            <p>We upload the information of worlds best sports vehicles in our website.</p>
+        </div>
+        <div>
+            <h3>Contact Us</h3>
+            <p style="cursor: pointer;">Email.com:support@sportsvehicle.com</p>
+            <p style="cursor: pointer;;">Phone:181-5555-222-454</p>
+        </div>
+        <div>
+            <h3>Follow Us</h3>
+            <p style="cursor: pointer;">Facebook | Instagram | Twitter</p>
+        </div>
+    </div>
+
+
+</body>
+
+</html>
